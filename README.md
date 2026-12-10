@@ -1,9 +1,5 @@
 # Impact du Changement Climatique sur les Rendements du Blé Tendre Européen (1995–2023)
 
-[![R](https://img.shields.io/badge/Language-R-276DC3?style=flat&logo=r&logoColor=white)](https://www.r-project.org/)
-[![LaTeX](https://img.shields.io/badge/Typesetting-LaTeX-008080?style=flat&logo=latex&logoColor=white)](https://www.latex-project.org/)
-[![Econometrics](https://img.shields.io/badge/Method-Panel%20Data%20Econometrics-success)]()
-
 ## 📋 Présentation du projet
 
 Réalisé dans le cadre du Master 1 *Économie de l'Entreprise et des Marchés* (parcours *Quantification et Analyse Économique*) à l'Université Marie & Louis Pasteur (Besançon), ce projet d'étude économétrique répond à une étude de cas pour l'entreprise fictive **AgriYield**.
