@@ -2,7 +2,7 @@
 
 ## 📋 Présentation du projet
 
-Réalisé dans le cadre du Master 1 *Économie de l'Entreprise et des Marchés* (parcours *Quantification et Analyse Économique*) à l'Université Marie & Louis Pasteur (Besançon), en collaboration avec des étudiants de Master 2, ce projet d'étude économétrique répond à une étude de cas pour l'entreprise fictive AgriYield.
+Réalisé dans le cadre du Master 1 *Économie de l'Entreprise et des Marchés* (parcours *Quantification et Analyse Économique*) à l'Université Marie et Louis Pasteur (Besançon), en collaboration avec des étudiants de Master 2, ce projet d'étude économétrique répond à une étude de cas pour l'entreprise fictive AgriYield.
 
 **Problématique :** Dans quelle mesure les chocs climatiques (extrêmes thermiques et régimes de précipitations) affectent-ils la productivité du blé tendre dans l'Union européenne, et quels leviers d'adaptation (investissements, intrants) permettent d'en atténuer les effets ?
 
