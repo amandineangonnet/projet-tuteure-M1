@@ -6,7 +6,7 @@ Réalisé dans le cadre du Master 1 *Économie de l'Entreprise et des Marchés* 
 
 **Problématique :** Dans quelle mesure les chocs climatiques (extrêmes thermiques et régimes de précipitations) affectent-ils la productivité du blé tendre dans l'Union européenne, et quels leviers d'adaptation (investissements, intrants) permettent d'en atténuer les effets ?
 
-* **Auteurs :** Amandine Angonnet, Salimata Doucoure, Sarah-Myriam Ouattara, Alix Vermot Petit Outhenin
+* **Auteurs :** Amandine ANGONNET, Salimata DOUCOURE, Sarah-Myriam OUATTARA, Alix VERMOT PETIT OUTHENIN
 ---
 
 ## 🗄️ Données et Périmètre
